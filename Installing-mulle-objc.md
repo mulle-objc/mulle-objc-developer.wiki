@@ -1,3 +1,3 @@
-Welcome to the mulle-objc-developer wiki!
+# Install tips for various platforms
 
 * [Installation on Linux](Installation-on-Linux)
