@@ -4,7 +4,7 @@
 MULLE_BUILD_VERSION=0.10.0
 MULLE_BOOTSTRAP_VERSION=2.5.0
 MULLE_CLANG_VERSION=3.9.0
-DIST=trusty-amd64
+DIST=trusty-amd64 # xenial-amd64 also available
 
 
 # get mulle-clang first, if this fails you don't need to wait so long
