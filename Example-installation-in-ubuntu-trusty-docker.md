@@ -6,6 +6,8 @@ MULLE_BOOTSTRAP_VERSION=2.5.0
 MULLE_CLANG_VERSION=3.9.0
 DIST=trusty-amd64 # xenial-amd64 also available
 
+apt-get update
+apt-get -y install curl
 
 # get mulle-clang first, if this fails you don't need to wait so long
 curl -O -L "http://download.codeon.de/bottles/mulle-clang-${MULLE_CLANG_VERSION}-${DIST}.deb"
@@ -13,19 +15,16 @@ dpkg --install "mulle-clang-${MULLE_CLANG_VERSION}-${DIST}.deb"
 
 # depressing: cmake on debian is too old and add-apt-repository requires python and a lot of crap
 # from software-properties-common
-apt-get update
-apt-get upgrade
-apt-get install software-properties-common
+apt-get -y install software-properties-common
 
 #
-# curl to grab stuff
 # git is needed by mulle-bootstrap
 # cmake is needed by mulle-bootstrap
 # build-essential is needed (?) by mulle-clang
 #
 add-apt-repository -y ppa:george-edison55/cmake-3.x
 apt-get update
-apt-get install curl git build-essential cmake
+apt-get -y install git build-essential cmake
 
 # get mulle-bootstrap
 curl -O -L "https://github.com/mulle-nat/mulle-bootstrap/archive/${MULLE_BOOTSTRAP_VERSION}.tar.gz"
