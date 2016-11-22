@@ -21,7 +21,7 @@ apt-get install software-properties-common
 # curl to grab stuff
 # git is needed by mulle-bootstrap
 # cmake is needed by mulle-bootstrap
-# build-essential is needed by mulle-clang
+# build-essential is needed (?) by mulle-clang
 #
 add-apt-repository -y ppa:george-edison55/cmake-3.x
 apt-get update
@@ -36,7 +36,6 @@ tar xfz "${MULLE_BOOTSTRAP_VERSION}.tar.gz"
 curl -O -L "https://github.com/mulle-nat/mulle-build/archive/${MULLE_BUILD_VERSION}.tar.gz"
 tar xfz "${MULLE_BUILD_VERSION}.tar.gz"
 ( cd "mulle-build-${MULLE_BUILD_VERSION}" ; ./install.sh /usr )
-
 
 # build mulle-objc libraries
 mulle-install --prefix /usr --branch release https://github.com/mulle-objc/mulleobjc
