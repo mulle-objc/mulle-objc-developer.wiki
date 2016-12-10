@@ -1,6 +1,6 @@
 # Install tips for various platforms
 
-* [Example: Docker Installation Ubuntu trusty](Example-installation-in-ubuntu-trusty-docker)
+* [Example: Docker Installation Ubuntu trusty](Example-installation-in-an-ubuntu-14.04-(trusty)-docker)
 * [Problems with linuxbrew](Problems-with-linuxbrew)
 
 # Miscellaneous
