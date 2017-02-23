@@ -37,6 +37,7 @@ mulle-bootstrap setting embedded_repositories https://github.com/mulle-objc/mull
 mulle-bootstrap
 
 cat <<EOF > CMakeList.txt
+...
 set( CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} ${CMAKE_SOURCE_DIR}/mulle-configuration)
 
 set( MULLE_LANGUAGE "ObjC")
@@ -45,6 +46,8 @@ if( "${CMAKE_BUILD_TYPE}" STREQUAL "Debug")
 else()
   include( Release)
 endif()
+...
+EOF
 ```
 
 ## Use mulle-build to create your program
