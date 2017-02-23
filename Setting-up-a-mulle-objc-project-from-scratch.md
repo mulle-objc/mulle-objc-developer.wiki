@@ -22,6 +22,11 @@ mulle-bootstrap
 mkdir src
 cat <<EOF > src/a.m
 #import <Foundation/Foundation>
+
+main()
+{
+   NSLog( @"hello");
+}
 EOF
 ```
 
@@ -30,15 +35,22 @@ EOF
 ```
 cat <<EOF > CMakeList.txt
 ...
+cmake_minimum_required (VERSION 3.0)
+
+project (a)
+
 find_library( FOUNDATION_LIBRARY   NAMES Foundation)
 
 add_executable( a
 src/a.m
 )
 
-TARGET_LINK_LIBRARIES( a
+target_link_libraries( a
 ${FOUNDATION_LIBRARY}
 )
+
+install( TARGETS a DESTINATION "bin")
+
 ...
 EOF
 ```
