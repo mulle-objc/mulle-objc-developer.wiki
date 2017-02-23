@@ -3,6 +3,10 @@
 * [Example: Docker Installation Ubuntu trusty](Example-installation-in-an-ubuntu-14.04-(trusty)-docker)
 * [Problems with linuxbrew](Problems-with-linuxbrew)
 
+## Developer tips 
+
+* [Setting up a mulle objc project from scratch](Setting-up-a-mulle-objc-project-from-scratch)
+
 ## Wikis
 
 * [Runtime WIKI](/mulle-objc/mulle-objc-runtime/wiki)
