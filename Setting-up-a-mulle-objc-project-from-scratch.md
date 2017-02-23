@@ -1,5 +1,8 @@
 > Another work in progress. This will work when MulleFoundation gets released
 
+If `mulle-objc-init` is available, just run this. It will do the following things for you automatically.
+
+
 ## Get the Foundation via mulle-bootstrap
 
 ```
