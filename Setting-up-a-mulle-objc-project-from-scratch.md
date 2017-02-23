@@ -1,4 +1,4 @@
-> Another work in progress.
+> Another work in progress. This will work when MulleFoundation gets released
 
 ## Get the Foundation via mulle-bootstrap
 
