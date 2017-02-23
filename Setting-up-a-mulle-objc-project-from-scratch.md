@@ -30,11 +30,21 @@ EOF
 ```
 ```
 
-## Get mulle-configuration to make a bit easier
+## Get mulle-configuration to make things a bit easier
 
 ```
 mulle-bootstrap setting embedded_repositories https://github.com/mulle-objc/mulle-configuration
 mulle-bootstrap
+
+cat <<EOF > CMakeList.txt
+set( CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} ${CMAKE_SOURCE_DIR}/mulle-configuration)
+
+set( MULLE_LANGUAGE "ObjC")
+if( "${CMAKE_BUILD_TYPE}" STREQUAL "Debug")
+  include( Debug)
+else()
+  include( Release)
+endif()
 ```
 
 ## Use mulle-build to create your program
