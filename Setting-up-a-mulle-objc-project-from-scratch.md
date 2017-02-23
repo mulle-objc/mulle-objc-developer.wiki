@@ -28,6 +28,19 @@ EOF
 ## Create CMakeLists.txt
 
 ```
+cat <<EOF > CMakeList.txt
+...
+find_library( FOUNDATION_LIBRARY   NAMES Foundation)
+
+add_executable( a
+src/a.m
+)
+
+TARGET_LINK_LIBRARIES( a
+${MULLE_FOUNDATION_LIBRARY}
+)
+...
+EOF
 ```
 
 ## Get mulle-configuration to make things a bit easier
