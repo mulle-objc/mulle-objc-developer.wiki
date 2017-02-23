@@ -4,7 +4,7 @@
 
 ```
 echo "mulle-clang" > .CC
-echo "MulleObjCOSFoundation" > .CXX
+echo "mulle-clang" > .CXX
 ```
 
 
