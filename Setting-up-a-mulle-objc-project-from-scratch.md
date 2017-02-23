@@ -39,8 +39,6 @@ cmake_minimum_required (VERSION 3.0)
 
 project (a)
 
-###
-
 find_library( FOUNDATION_LIBRARY   NAMES Foundation)
 
 add_executable( a
