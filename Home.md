@@ -5,7 +5,7 @@
 
 ## Wikis
 
-* [Runtime WIKI](/mulle-objc/mulle-objc/runtime/wiki)
+* [Runtime WIKI](/mulle-objc/mulle-objc-runtime/wiki)
 
 ## Miscellaneous
 
