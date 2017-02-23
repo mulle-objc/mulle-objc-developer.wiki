@@ -1,13 +1,5 @@
 > Another work in progress.
 
-## Set the C compiler for mulle-bootstrap and mulle-build
-
-```
-echo "mulle-clang" > .CC
-echo "mulle-clang" > .CXX
-```
-
-
 ## Get the Foundation via mulle-bootstrap
 
 ```
@@ -67,6 +59,11 @@ sed -i -e '/^project/r mulle-configuration/MulleObjC.cmake.snippet' CMakeLists.t
 ## Use mulle-build to create your program
 
 ```
+## Set the C compiler for mulle-build
+
+```
+echo "mulle-clang" > .CC
+echo "mulle-clang" > .CXX
 mulle-build
 ```
 
