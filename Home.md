@@ -7,7 +7,7 @@
 
 * [Setting up a mulle objc project from scratch](Setting-up-a-mulle-objc-project-from-scratch)
 
-## Wikis
+## Other Wikis
 
 * [Runtime WIKI](/mulle-objc/mulle-objc-runtime/wiki). This Wiki also contains tips for porting existing code to **mulle-objc**
 
