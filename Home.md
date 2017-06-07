@@ -5,7 +5,6 @@
 
 ## Developer tips 
 
-* [Setting up a mulle objc project from scratch](Setting-up-a-mulle-objc-project-from-scratch)
 * [Do I need dependencies in my class or category ?](Do-I-need--dependencies-in-my-class-or-category-%3F)
 
 ## Other Wikis
