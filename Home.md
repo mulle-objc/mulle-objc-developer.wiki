@@ -1,7 +1,3 @@
-## Install tips for various platforms
-
-* [Problems with linuxbrew](Problems-with-linuxbrew)
-
 ## Developer tips 
 
 * [Do I need dependencies in my class or category ?](Do-I-need--dependencies-in-my-class-or-category-%3F)
@@ -9,6 +5,10 @@
 ## Other Wikis
 
 * [Runtime WIKI](/mulle-objc/mulle-objc-runtime/wiki). This Wiki also contains tips for porting existing code to **mulle-objc**
+
+## Install tips for various platforms
+
+* [Problems with linuxbrew](Problems-with-linuxbrew)
 
 ## Miscellaneous
 
