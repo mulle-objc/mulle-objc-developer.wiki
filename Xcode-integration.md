@@ -19,8 +19,8 @@ brew install mulle-kybernetik/software/Foundation
 ## Change Project "Build Settings"
 
 This has to be done for every new project. You may want to use a `.xcconfig` file to set this
-more easily. Edit the settings of the "project" not the "target". Check the "target" though that
-all changed settings a properly propagated.
+more easily. Edit the settings of the "project" not the "target". Check the *target settings* though that
+all changed *project settings* are properly inherited.
 
 ###  Choose mulle-clang compiler
 
@@ -44,7 +44,7 @@ Set `GCC_C_LANGUAGE_STANDARD` to "c11".
 ### Add Search Paths
 
 Add `/usr/local/include`to `HEADER_SEARCH_PATHS`/`Header Search Paths`.
-Add `/usr/local/lib` to `LIBRARY_SEARCH_PATHS`.
+Add `/usr/local/lib` to `LIBRARY_SEARCH_PATHS`/`Library Search Paths`.
 
 ## Change Target "Build Phases"
 
