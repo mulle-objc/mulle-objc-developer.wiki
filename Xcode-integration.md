@@ -33,6 +33,8 @@ Turn off `CLANG_ENABLE_OBJC_WEAK`. Just hit DELETE. The project should revert to
 
 Set `CLANG_LINK_OBJC_RUNTIME` to "NO".
 
+Turn off `CLANG_ENABLE_MODULES`. Just hit DELETE. The project should revert to the default "NO".
+
 Set `COMPILER_INDEX_STORE_ENABLE`/`Enable Index-While-Building Functionality` to "NO".
 
 ### Add libFoundation.dylib 
