@@ -1,6 +1,5 @@
 ## Developer tips 
 
-* [Do I need dependencies in my class or category ?](Do-I-need--dependencies-in-my-class-or-category-%3F)
 * [Xcode integration](Xcode-integration)
 
 ## Other Wikis
