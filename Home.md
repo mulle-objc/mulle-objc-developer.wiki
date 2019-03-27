@@ -11,6 +11,7 @@
 ## Install tips for various platforms
 
 * [Problems with linuxbrew](Problems-with-linuxbrew)
+* [Problems with Travis CI](Problems-with-Travis-CI)
 
 ## Miscellaneous
 
