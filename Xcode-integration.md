@@ -1,4 +1,6 @@
-For Xcode integration it is recommended to use the "legacy workflow" with shared libraries, as it is simpler to setup and maintain.
+For Xcode integration it is recommended to use the "legacy workflow" with shared libraries, as it is simpler to setup and maintain. 
+
+> Last checked in 2019 against Xcode 9.4.1
 
 ## Install "Legacy workflow"
 
@@ -12,7 +14,7 @@ brew install mulle-kybernetik/software/Foundation
 ```
 /usr/local/bin/mulle-clang-add-to-xcode
 ```
-
+> This is currently (7.0.0) not installed properly. Grab it [from here](//raw.githubusercontent.com/mulle-objc/mulle-objc-developer/release/mulle-clang-add-to-xcode) and run it manually.
 
 ## Change Project "Build Settings"
 
