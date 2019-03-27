@@ -1,10 +1,18 @@
 For Xcode integration it is recommended to use the "legacy workflow" with shared libraries, as it is simpler to setup and maintain.
 
-### Install "Legacy workflow"
+## Install "Legacy workflow"
 
 ```
 brew install mulle-kybernetik/software/Foundation
 ```
+
+
+## Add mulle-clang as a compiler to Xcode
+
+```
+/usr/local/bin/mulle-clang-add-to-xcode
+```
+
 
 ## Change "Build Settings"
 
@@ -12,14 +20,10 @@ This has to be done for every new project. You may want to use a `.xcconfig` fil
 more easily. Edit the settings of the "project" not the "target". Check the "target" though that
 all changed settings a properly propagated.
 
+###  Choose mulle-clang compiler
 
-### Add mulle-clang as a compiler to Xcode
+Set `GCC_VERSION`/`Compiler for C/C++/Objective-C` to "`MulleClang`/`de.codeon.compilers.mulle-clang`.
 
-```
-/usr/local/bin/mulle-clang-add-to-xcode
-```
-
-`MulleClang` should now be a choosable option in the project "Build Settings" as `GCC_VERSION`/`Compiler for C/C++/Objective-C`. 
 
 ### Disable Apple runtime features
 
