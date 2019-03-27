@@ -37,8 +37,11 @@ Turn off `CLANG_ENABLE_MODULES`. Just hit DELETE. The project should revert to t
 
 Set `COMPILER_INDEX_STORE_ENABLE`/`Enable Index-While-Building Functionality` to "NO".
 
+Set `GCC_C_LANGUAGE_STANDARD` to "c11".
+
+
 ### Add libFoundation.dylib 
 
-Set `SYSTEM_HEADER_SEARCH_PATHS`/`System Header Search Paths` to `/usr/local/include:$(inherited)`.
+Set `HEADER_SEARCH_PATHS`/`Header Search Paths` to `/usr/local/include:$(inherited)`.
 Set `LIBRARY_SEARCH_PATHS`/`Library Search Paths` to `/usr/local/lib:$(inherited)`.
 
