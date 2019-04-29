@@ -18,8 +18,12 @@ brew install mulle-kybernetik/software/Foundation
 
 ## Change Project "Build Settings"
 
-This has to be done for every new project. You may want to use a `.xcconfig` file to set this
-more easily. Edit the settings of the "project" not the "target". Check the *target settings* though that
+This has to be done for every new project. 
+
+> You may want to use a `.xcconfig` file to set this more easily. 
+> TODO: provide .xcconfig file here
+
+Edit the settings of the "project" not the "target". But do check the *target settings*, that
 all changed *project settings* are properly inherited.
 
 ###  Choose mulle-clang compiler
